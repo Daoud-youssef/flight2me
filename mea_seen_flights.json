@@ -23,17 +23,17 @@
       }
     },
     "BEY->DOH 2027-01-01": {
-      "MEA|3:05 PM on Fri, Jan 1|7:15 PM on Fri, Jan 1": {
-        "dep": "3:05 PM on Fri, Jan 1",
-        "arr": "7:15 PM on Fri, Jan 1",
-        "duration": "3 hr 10 min",
-        "price": "$823"
-      },
       "MEA|10:40 PM on Fri, Jan 1|2:50 AM on Sat, Jan 2": {
         "dep": "10:40 PM on Fri, Jan 1",
         "arr": "2:50 AM on Sat, Jan 2",
         "duration": "3 hr 10 min",
         "price": "$823"
+      },
+      "MEA|3:05 PM on Fri, Jan 1|7:15 PM on Fri, Jan 1": {
+        "dep": "3:05 PM on Fri, Jan 1",
+        "arr": "7:15 PM on Fri, Jan 1",
+        "duration": "3 hr 10 min",
+        "price": "Price unavailable"
       }
     }
   },
