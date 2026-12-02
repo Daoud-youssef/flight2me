@@ -17,4 +17,4 @@
 
 | Departs | Arrives | Duration | Price |
 |---|---|---|---|
-| 10:40 PM on Fri, Jan 1 | 2:50 AM on Sat, Jan 2 | 3 hr 10 min | CA$1172 |
+| 10:40 PM on Fri, Jan 1 | 2:50 AM on Sat, Jan 2 | 3 hr 10 min | $823 |
