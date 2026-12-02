@@ -10,11 +10,11 @@
 
 | Departs | Arrives | Duration | Price |
 |---|---|---|---|
-| 8:15 PM on Fri, Dec 18 | 10:20 PM on Fri, Dec 18 | 3 hr 5 min | $566 |
-| 3:50 AM on Fri, Dec 18 | 5:55 AM on Fri, Dec 18 | 3 hr 5 min | $710 |
+| 8:15 PM on Fri, Dec 18 | 10:20 PM on Fri, Dec 18 | 3 hr 5 min | CA$807 |
+| 3:50 AM on Fri, Dec 18 | 5:55 AM on Fri, Dec 18 | 3 hr 5 min | CA$1012 |
 
 ## BEY → DOH  2027-01-01
 
 | Departs | Arrives | Duration | Price |
 |---|---|---|---|
-| 10:40 PM on Fri, Jan 1 | 2:50 AM on Sat, Jan 2 | 3 hr 10 min | $823 |
+| 10:40 PM on Fri, Jan 1 | 2:50 AM on Sat, Jan 2 | 3 hr 10 min | CA$1174 |

@@ -13,13 +13,13 @@
         "dep": "8:15 PM on Fri, Dec 18",
         "arr": "10:20 PM on Fri, Dec 18",
         "duration": "3 hr 5 min",
-        "price": "$566"
+        "price": "CA$807"
       },
       "MEA|3:50 AM on Fri, Dec 18|5:55 AM on Fri, Dec 18": {
         "dep": "3:50 AM on Fri, Dec 18",
         "arr": "5:55 AM on Fri, Dec 18",
         "duration": "3 hr 5 min",
-        "price": "$710"
+        "price": "CA$1012"
       }
     },
     "BEY->DOH 2027-01-01": {
@@ -27,7 +27,7 @@
         "dep": "10:40 PM on Fri, Jan 1",
         "arr": "2:50 AM on Sat, Jan 2",
         "duration": "3 hr 10 min",
-        "price": "$823"
+        "price": "CA$1174"
       }
     }
   },
