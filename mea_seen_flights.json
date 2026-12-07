@@ -5,13 +5,19 @@
         "dep": "4:15 PM on Thu, Dec 17",
         "arr": "6:20 PM on Thu, Dec 17",
         "duration": "3 hr 5 min",
-        "price": "$572"
+        "price": "$571"
+      },
+      "MEA|8:15 PM on Thu, Dec 17|10:20 PM on Thu, Dec 17": {
+        "dep": "8:15 PM on Thu, Dec 17",
+        "arr": "10:20 PM on Thu, Dec 17",
+        "duration": "3 hr 5 min",
+        "price": "$571"
       },
       "MEA|3:50 AM on Thu, Dec 17|5:55 AM on Thu, Dec 17": {
         "dep": "3:50 AM on Thu, Dec 17",
         "arr": "5:55 AM on Thu, Dec 17",
         "duration": "3 hr 5 min",
-        "price": "$770"
+        "price": "$769"
       }
     },
     "DOH->BEY 2026-12-18": {
@@ -43,6 +49,7 @@
       "MEA|3:50 AM on Thu, Dec 17|5:55 AM on Thu, Dec 17",
       "MEA|4:15 PM on Thu, Dec 17|6:20 PM on Thu, Dec 17",
       "MEA|7:55 PM on Thu, Dec 17|10:00 PM on Thu, Dec 17",
+      "MEA|8:15 PM on Thu, Dec 17|10:20 PM on Thu, Dec 17",
       "MEA|9:10 PM on Thu, Dec 17|11:15 PM on Thu, Dec 17"
     ],
     "DOH->BEY 2026-12-18": [
