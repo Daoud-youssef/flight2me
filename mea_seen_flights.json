@@ -39,13 +39,13 @@
         "dep": "10:40 PM on Fri, Jan 1",
         "arr": "2:50 AM on Sat, Jan 2",
         "duration": "3 hr 10 min",
-        "price": "CA$674"
+        "price": "$468"
       },
       "MEA|3:05 PM on Fri, Jan 1|7:15 PM on Fri, Jan 1": {
         "dep": "3:05 PM on Fri, Jan 1",
         "arr": "7:15 PM on Fri, Jan 1",
         "duration": "3 hr 10 min",
-        "price": "CA$1185"
+        "price": "$823"
       }
     }
   },
