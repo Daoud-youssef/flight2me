@@ -4,8 +4,8 @@
 
 | Departs | Arrives | Duration | Price |
 |---|---|---|---|
-| 3:50 AM on Thu, Dec 17 | 5:55 AM on Thu, Dec 17 | 3 hr 5 min | $872 |
-| 8:15 PM on Thu, Dec 17 | 10:20 PM on Thu, Dec 17 | 3 hr 5 min | $872 |
+| 3:50 AM on Thu, Dec 17 | 5:55 AM on Thu, Dec 17 | 3 hr 5 min | $879 |
+| 8:15 PM on Thu, Dec 17 | 10:20 PM on Thu, Dec 17 | 3 hr 5 min | $879 |
 
 ## DOH → BEY  2026-12-18
 
