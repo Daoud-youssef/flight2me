@@ -5,25 +5,25 @@
         "dep": "4:15 PM on Thu, Dec 17",
         "arr": "6:20 PM on Thu, Dec 17",
         "duration": "3 hr 5 min",
-        "price": "$526"
+        "price": "CA$758"
       },
       "MEA|8:15 PM on Thu, Dec 17|10:20 PM on Thu, Dec 17": {
         "dep": "8:15 PM on Thu, Dec 17",
         "arr": "10:20 PM on Thu, Dec 17",
         "duration": "3 hr 5 min",
-        "price": "$567"
+        "price": "CA$817"
       },
       "MEA|3:50 AM on Thu, Dec 17|5:55 AM on Thu, Dec 17": {
         "dep": "3:50 AM on Thu, Dec 17",
         "arr": "5:55 AM on Thu, Dec 17",
         "duration": "3 hr 5 min",
-        "price": "$875"
+        "price": "CA$1261"
       },
       "MEA|9:10 PM on Thu, Dec 17|11:15 PM on Thu, Dec 17": {
         "dep": "9:10 PM on Thu, Dec 17",
         "arr": "11:15 PM on Thu, Dec 17",
         "duration": "3 hr 5 min",
-        "price": "$875"
+        "price": "CA$1261"
       }
     },
     "DOH->BEY 2026-12-18": {
@@ -31,13 +31,13 @@
         "dep": "8:15 PM on Fri, Dec 18",
         "arr": "10:20 PM on Fri, Dec 18",
         "duration": "3 hr 5 min",
-        "price": "$447"
+        "price": "CA$644"
       },
       "MEA|3:50 AM on Fri, Dec 18|5:55 AM on Fri, Dec 18": {
         "dep": "3:50 AM on Fri, Dec 18",
         "arr": "5:55 AM on Fri, Dec 18",
         "duration": "3 hr 5 min",
-        "price": "$875"
+        "price": "CA$1261"
       }
     },
     "BEY->DOH 2027-01-01": {
@@ -45,13 +45,13 @@
         "dep": "10:40 PM on Fri, Jan 1",
         "arr": "2:50 AM on Sat, Jan 2",
         "duration": "3 hr 10 min",
-        "price": "$468"
+        "price": "CA$675"
       },
       "MEA|3:05 PM on Fri, Jan 1|7:15 PM on Fri, Jan 1": {
         "dep": "3:05 PM on Fri, Jan 1",
         "arr": "7:15 PM on Fri, Jan 1",
         "duration": "3 hr 10 min",
-        "price": "$823"
+        "price": "CA$1186"
       }
     }
   },
