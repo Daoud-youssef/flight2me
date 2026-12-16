@@ -6,8 +6,7 @@
 |---|---|---|---|
 | 8:15 PM on Thu, Dec 17 | 10:20 PM on Thu, Dec 17 | 3 hr 5 min | $450 |
 | 9:10 PM on Thu, Dec 17 | 11:15 PM on Thu, Dec 17 | 3 hr 5 min | $502 |
-| 3:50 AM on Thu, Dec 17 | 5:55 AM on Thu, Dec 17 | 3 hr 5 min | $571 |
-| 4:15 PM on Thu, Dec 17 | 6:20 PM on Thu, Dec 17 | 3 hr 5 min | $880 |
+| 4:15 PM on Thu, Dec 17 | 6:20 PM on Thu, Dec 17 | 3 hr 5 min | $571 |
 
 ## DOH → BEY  2026-12-18
 
