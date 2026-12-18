@@ -10,8 +10,7 @@
 
 | Departs | Arrives | Duration | Price |
 |---|---|---|---|
-| 8:15 PM on Fri, Dec 18 | 10:20 PM on Fri, Dec 18 | 3 hr 5 min | $450 |
-| 3:50 AM on Fri, Dec 18 | 5:55 AM on Fri, Dec 18 | 3 hr 5 min | $881 |
+| 8:15 PM on Fri, Dec 18 | 10:20 PM on Fri, Dec 18 | 3 hr 5 min | $453 |
 
 ## BEY → DOH  2027-01-01
 
